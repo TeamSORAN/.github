@@ -17,6 +17,8 @@
 
 - **[`TeamSORAN/soran-ui-translation`](https://github.com/TeamSORAN/soran-ui-translation)** — 결정론적 경량 구조화 UI 그래프 추출기, 200문항 대조·절제 실험 파이프라인, LLM Judge 선정 벤치마크, 정적 UI 번역 시연 데모
 
-## 실제 스냅샷 번역 비교 예시 (Worst vs Best)
+## 제안 구조 및 실제 스냅샷 번역 비교
+
+![결정론적 경량 구조화 UI 그래프 구조도](https://raw.githubusercontent.com/TeamSORAN/soran-ui-translation/main/docs/assets/ui-graph-architecture.png)
 
 ![mathoverflow.net Press 번역 비교](https://raw.githubusercontent.com/TeamSORAN/soran-ui-translation/main/docs/assets/case-press-comparison.png)
