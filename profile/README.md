@@ -1,4 +1,4 @@
-![SORAN: 결정론적 경량 구조화 UI 그래프 기반 웹 UI 번역](https://raw.githubusercontent.com/TeamSORAN/soran-ui-translation/main/docs/assets/soran-hero-banner.png)
+![SORAN: 결정론적 경량 구조화 UI 그래프 기반 웹 UI 번역](https://raw.githubusercontent.com/TeamSORAN/soran-ui-translation/main/docs/assets/hero-banner.png)
 
 > 경희대학교 2026-2 데이터분석캡스톤디자인 <b>소란(SORAN)</b> 팀 공식 GitHub Organization입니다.
 
